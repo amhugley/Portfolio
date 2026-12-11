@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "8e33fc89-beba-4169-9133-1e737c456ae5": {
+      "ProjectGuid": "8e33fc89-beba-4169-9133-1e737c456ae5",
+      "DisplayName": "ConsoleApp1",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
