@@ -2,7 +2,7 @@
 
 
 
-This portfolio contains selected examples demonstrating software development, SQL, and data processing concepts. The examples are intended to showcase technical skills while respecting confidential and proprietary information from previous employers.
+This repository contains selected examples of SQL, C#, and data-processing solutions that demonstrate software development concepts and coding practices. All examples are personal projects and do not contain confidential or proprietary information from previous employers.
 
 
 
